@@ -25,10 +25,8 @@
 | Banned | Replacement |
 |--------|-------------|
 | TypeScript | AffineScript |
-| Deno | Bun |
-| Node.js | Bun |
-| npm | Bun |
-| pnpm/yarn | Bun |
+| Node.js | Bun (fallbacks: Deno, then pnpm) |
+| yarn | Bun (fallbacks: Deno, then pnpm) |
 | Go | Rust |
 | Python | Julia/Rust/AffineScript |
 | Java/Kotlin | Rust/Tauri/Dioxus |
