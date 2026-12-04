@@ -7,7 +7,7 @@ bun = "latest"
 # Package managers
 pnpm = "latest"
 cargo = "latest"
-go-task = "latest"
+just = "latest"
 
 # Formatting & Linting
 shfmt = "latest"
@@ -30,7 +30,6 @@ gnu-grep = "latest"
 
 # Task runner alias
 [alias]
-task = "go-task"
 
 # Project commands. mise [alias] maps tool names only; commands are [tasks].
 [tasks.lint]
