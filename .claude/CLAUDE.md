@@ -25,10 +25,7 @@
 | Banned | Replacement |
 |--------|-------------|
 | TypeScript | AffineScript |
-| Deno | Bun |
-| Node.js | Bun |
-| npm | Bun |
-| pnpm/yarn | Bun |
+| yarn | Bun |
 | Go | Rust |
 | Python | Julia/Rust/AffineScript |
 | Java/Kotlin | Rust/Tauri/Dioxus |
@@ -41,7 +38,7 @@
 For neural network implementations:
 - **Rust** preferred for ESN, LSM, and performance-critical neural code
 - **AffineScript** for web-based visualizations and UIs
-- **Deno** for orchestration and API servers
+- **Bun** for orchestration and API servers (JavaScript runtime order: Bun > Deno > pnpm > npm, from one `package.json` that carries every runtime's lock, written by `js-runtimes regen`; `standards/3-practice/LANGUAGE-POLICY.adoc` §1.3–§1.4)
 
 ### Security Requirements
 
