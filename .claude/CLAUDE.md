@@ -39,7 +39,7 @@
 For neural network implementations:
 - **Rust** preferred for ESN, LSM, and performance-critical neural code
 - **AffineScript** for web-based visualizations and UIs
-- **Deno** for orchestration and API servers
+- **Bun** for orchestration and API servers (JavaScript runtime order: Bun > Deno > pnpm > npm, from one `package.json` that carries every runtime's lock, written by `js-runtimes regen`; policy and tool are external to this repo: `metadatastician/standards` `3-practice/LANGUAGE-POLICY.adoc` §1.3–§1.4, and the estate `js-runtimes` tool)
 
 ### Security Requirements
 
